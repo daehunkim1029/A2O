@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35794060/README.md)
+[README.md](https://github.com/user-attachments/files/35794100/README.md)
 <div align="center">
 
 <img src="assets/banner.png" alt="A2O: Asset-to-Occupancy for Vision-Only Semantic 3D Occupancy Auto-Labeling" width="100%">
@@ -12,7 +12,7 @@ Jun Won Choi<sup>†</sup>
 
 <sup>\*</sup> Equal contribution &nbsp;&nbsp; <sup>†</sup> Corresponding author
 
-[![Project Page](https://img.shields.io/badge/Project-Page-19E9F3)](https://snu-adr.github.io/A2O-Page/)
+[![Project Page](https://img.shields.io/badge/Project-Page-19E9F3)](https://daehunkim1029.github.io/A2O-Page/)
 [![arXiv](https://img.shields.io/badge/arXiv-Coming%20Soon-b31b1b)](#citation)
 [![Code](https://img.shields.io/badge/Code-Coming%20Soon-6B7782)](#getting-started)
 
@@ -91,7 +91,7 @@ Occupancy prediction on Occ3D-nuScenes. Both auto-label sets train the same STCO
 | **A2O (ours) + STCOcc** | **61.76** | **26.61** |
 
 The "others" and "other flat" classes are excluded from mIoU. Per-class numbers for both tables are on the
-[project page](https://snu-adr.github.io/A2O-Page/).
+[project page](https://daehunkim1029.github.io/A2O-Page/).
 
 ## Qualitative results
 
@@ -100,7 +100,7 @@ The "others" and "other flat" classes are excluded from mIoU. Per-class numbers 
 </p>
 
 Same scene, same camera path: ground truth, GaussianFlowOcc and A2O. More scenes and close-ups of distant
-and occluded vehicles are on the [project page](https://snu-adr.github.io/A2O-Page/).
+and occluded vehicles are on the [project page](https://daehunkim1029.github.io/A2O-Page/).
 
 ## Getting started
 
