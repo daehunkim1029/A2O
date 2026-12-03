@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35794100/README.md)
 <div align="center">
 
 <img src="assets/banner.png" alt="A2O: Asset-to-Occupancy for Vision-Only Semantic 3D Occupancy Auto-Labeling" width="100%">
